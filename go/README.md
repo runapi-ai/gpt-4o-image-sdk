@@ -7,7 +7,7 @@ This README is the Go package guide inside the public `gpt-4o-image-sdk` reposit
 ## Install
 
 ```bash
-go get github.com/runapi-ai/gpt4o-image-sdk/go@latest
+go get github.com/runapi-ai/gpt-4o-image-sdk/go@latest
 ```
 
 ## Quick start
@@ -42,7 +42,7 @@ Use the public Go module with `github.com/runapi-ai/core-sdk/go` options when bu
 - Pricing and rate limits: https://runapi.ai/models/gpt-4o-image
 - Provider comparison: https://runapi.ai/providers/openai
 - Full catalog: https://runapi.ai/models
-- Repository: https://github.com/runapi-ai/gpt4o-image-sdk
+- Repository: https://github.com/runapi-ai/gpt-4o-image-sdk
 
 ## License
 

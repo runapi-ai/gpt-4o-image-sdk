@@ -28,7 +28,7 @@ RunAPI-generated file URLs are temporary. Download and store generated images, v
 
 ## Language notes
 
-Use Ruby keyword arguments and the `RunApi::Gpt4oImage` error classes when building image jobs, Rails workers, or scripts. The available resources are `text_to_image`. Keep `RUNAPI_API_KEY` in the environment or your secret manager; never commit API keys or callback secrets.
+Use Ruby keyword arguments and the `RunApi::Core` error classes when building image jobs, Rails workers, or scripts. The available resources are `text_to_image`. Keep `RUNAPI_API_KEY` in the environment or your secret manager; never commit API keys or callback secrets.
 
 ## Links
 
@@ -38,7 +38,7 @@ Use Ruby keyword arguments and the `RunApi::Gpt4oImage` error classes when build
 - Pricing and rate limits: https://runapi.ai/models/gpt-4o-image
 - Provider comparison: https://runapi.ai/providers/openai
 - Full catalog: https://runapi.ai/models
-- Repository: https://github.com/runapi-ai/gpt4o-image-sdk
+- Repository: https://github.com/runapi-ai/gpt-4o-image-sdk
 
 ## License
 

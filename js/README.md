@@ -38,7 +38,7 @@ Use the TypeScript types in `src/types.ts` and the resource classes under `src/r
 - Pricing and rate limits: https://runapi.ai/models/gpt-4o-image
 - Provider comparison: https://runapi.ai/providers/openai
 - Full catalog: https://runapi.ai/models
-- Repository: https://github.com/runapi-ai/gpt4o-image-sdk
+- Repository: https://github.com/runapi-ai/gpt-4o-image-sdk
 
 ## License
 

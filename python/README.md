@@ -52,7 +52,7 @@ Pass parameters as keyword arguments and catch the `runapi.gpt_4o_image` error c
 - Pricing and rate limits: https://runapi.ai/models/gpt-4o-image
 - Provider comparison: https://runapi.ai/providers/openai
 - Full catalog: https://runapi.ai/models
-- Repository: https://github.com/runapi-ai/gpt4o-image-sdk
+- Repository: https://github.com/runapi-ai/gpt-4o-image-sdk
 
 ## License
 
